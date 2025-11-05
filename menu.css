@@ -1,0 +1,108 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, #3a8ef6, #00c78b, #ffc857, #ff784f);
+  background-size: 400% 400%;
+ 
+  height: 100vh;
+  overflow: hidden;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ----- BARRA DE NAVEGACION ----- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffeb3b;
+}
+
+/* ----- BOTÓN INICIO DE SESIÓN ----- */
+.login-btn {
+  background: #fff;
+  color: #1f2029;
+  font-weight: 700;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.login-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #00c78b, #3a8ef6);
+  color: white;
+}
+
+/* ----- CONTENIDO PRINCIPAL ----- */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 80px);
+  text-align: center;
+  color: #fff;
+}
+.main h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+    color: #000000;
+}
+.main p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  color: #000000;
+  opacity: 0.9;
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+  .main h1 {
+    font-size: 2.8rem;
+  }
+  .main p {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,87 @@
+* {margin: 0; padding: 0; box-sizing: border-box;}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #3a8ef6, #00c78b, #ffc857, #ff784f);
+  background-size: 400% 400%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 40px 50px;
+  border-radius: 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  width: 380px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-group input {
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #fff;
+  color: #1f2029;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00c78b, #3a8ef6);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+a {
+  display: block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ffeb3b;
+}
+
+.hidden {
+  display: none;
+}
